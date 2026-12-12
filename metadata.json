@@ -1,0 +1,6 @@
+{
+  "name": "Veylo CRM — Launching Soon",
+  "description": "Playful animated launching-soon placeholder page for app.veylocrm.com while Veylo CRM prepares for takeoff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
